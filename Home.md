@@ -6,8 +6,8 @@ Micro8系列会一直更新下去，上部共计4章，分别为：生，老，�
 
 所有文章可转发，请保证两个前提：1.转载标注来源。2.自由，免费，共享，开源
 
-感谢那些致力于Micro8系列知识分享可爱的小伙伴：（不分先后）<br>
-@maskhed
+感谢那些致力于Micro8系列知识分享的小伙伴：（不分先后）<br>
+@maskhed<br>
 
 有多读者问赞赏码，如下，自愿<br>
 ![](https://raw.githubusercontent.com/Micropoor/Micro8/master/20190220112709.png)
