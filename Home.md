@@ -11,6 +11,7 @@ Micro8系列会一直更新下去，上部共计4章，分别为：生，老，�
 感谢那些致力于Micro8系列知识分享的小伙伴：（不分先后）<br>
 @maskhed<br>
 @klion<br>
+@倾旋<br>
 
 有读者问赞赏码，如下，自愿<br>
 ![](https://raw.githubusercontent.com/Micropoor/Micro8/master/20190220112709.png)
