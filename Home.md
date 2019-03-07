@@ -17,6 +17,7 @@ Micro8系列会一直更新下去，上部共计4章，分别为：生，老，�
 @maskhed<br>
 @klion<br>
 @倾旋<br>
+@三米前有蕉皮
 
 有读者问赞赏码，如下，自愿<br>
 ![](https://raw.githubusercontent.com/Micropoor/Micro8/master/20190220112709.png)
